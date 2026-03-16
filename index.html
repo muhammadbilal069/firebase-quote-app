@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quote App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- animated background -->
+<div class="background">
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+<div class="container">
+
+<h1>Quote App</h1>
+
+<div class="input-box">
+<input type="text" placeholder="Enter your quote..." id="quoteInput">
+<button id="addBtn">Add</button>
+</div>
+
+<ul id="quoteList"></ul>
+
+</div>
+
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <h2 id="popupText">Success</h2>
+    <button id="closeBtn">OK</button>
+  </div>
+</div>
+
+<script src="app.js" type="module"></script>
+</body>
+</html>
